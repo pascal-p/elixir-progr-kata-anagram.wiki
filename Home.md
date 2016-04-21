@@ -1,5 +1,7 @@
 Welcome to the elixir-progr-kata-anagram wiki!
 
+***
+
 ### mix session
 
 `iex(1)> KataAnagram.MyCore.main`
